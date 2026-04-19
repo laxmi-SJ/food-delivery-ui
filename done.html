@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order Completed</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .order-container {
+      background-color: #fff;
+      padding: 40px;
+      text-align: center;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .order-container .check-icon {
+      font-size: 60px;
+      color: rgba(249, 190, 64, 1);
+      margin-bottom: 20px;
+    }
+
+    .order-container h1 {
+      font-size: 28px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .order-container p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .order-container .btn {
+      background-color:rgba(249, 190, 64, 1);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    .order-container .btn:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);  
+    }
+  </style>
+</head>
+<body>
+
+  <div class="order-container">
+    <i class="fa-solid fa-circle-check check-icon"></i>
+    <h1>Order Placed Successfully!</h1>
+    <p>Thank you for your order. We’re processing it and will update you shortly.</p>
+    <a href="home.html" class="btn">Continue order</a>
+  </div>
+
+</body>
+</html>

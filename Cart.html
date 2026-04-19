@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SHE SERVES - Cart</title>
+  <link rel="stylesheet" href="cart.css" />
+</head>
+<body>
+  <form action="done.html" method="get">
+  <div class="container">
+    <header class="header">
+      <div class="logo">SHE <span>SERVES</span></div>
+      
+    </header>
+
+    <main class="cart">
+      <h2>Your Cart</h2>
+
+      <div class="cart-item">
+        <img src="https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/ckmuiaaqcjiqwbfids45" alt="Veg Thali" />
+        <div class="item-details">
+          <h3>Uttar Karnataka Thali</h3>
+          <p>Rice, Roti, sambar,baji</p>
+        </div>
+        <div class="quantity-control">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+        </div>
+        <div class="price">₹80</div>
+        <a class="remove">Remove</a>
+      </div>
+
+      <div class="cart-item">
+        <img src="https://swatisani.net/kitchen/wp-content/uploads/2015/10/IMG_9526.jpg" alt="Paneer Masala Combo" />
+        <div class="item-details">
+          <h3>Hydrabadi Biryani</h3>
+          <p>Sambar,chutney</p>
+        </div>
+        <div class="quantity-control">
+          <button>-</button>
+          <span>2</span>
+          <button>+</button>
+        </div>
+        <div class="price">₹120</div>
+        <a class="remove">Remove</a>
+      </div>
+
+      <div class="cart-item">
+        <img src="https://thumbs.dreamstime.com/b/famous-gujarati-dhokla-served-isolated-white-background-showcasing-its-soft-texture-savory-flavors-dhokla-famous-gujarati-365575699.jpg" alt="Healthy Millet Bowl" />
+        <div class="item-details">
+          <h3>Gujarati Dhokla</h3>
+          <p>4 pieces,chutney,tomate ketchup</p>
+        </div>
+        <div class="quantity-control">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+        </div>
+        <div class="price">₹100</div>
+        <a class="remove">Remove</a>
+      </div>
+
+      <input type="text" placeholder="Special instructions" class="special-input"/>
+
+      <section class="delivery">
+        <h3>Delivery Details</h3>
+        <input type="text" placeholder="Your Name" required/>
+        <input type="text" placeholder="Phone Number" reguired/>
+        <input type="text" placeholder="Delivery Address" required />
+        <div class="time-slot">12:00 PM – 12:30 PM</div>
+      </section>
+
+      <section class="summary">
+        <h3>Order Summary</h3>
+        <div class="total-row">₹520</div>
+
+        <label><input type="radio" name="payment" /> UPI / Wallet</label>
+        <label><input type="radio" name="payment" /> Credit/Debit Card</label>
+        <label><input type="radio" name="payment" /> Cash on Delivery</label>
+
+        <div class="total">
+          <strong>Total:</strong> ₹394
+        </div>
+        <button class="place-order">✅ PLACE ORDER</button>
+      </section>
+    </main>
+  </div>
+  </form>
+</body>
+</html>
+

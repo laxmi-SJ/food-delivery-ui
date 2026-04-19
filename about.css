@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+    /* Background-color:rgb(226, 208, 163); */
+    color:rgb(240, 241, 243);
+}
+body{
+    background-image: url("about.jpg");
+    background-size:cover;
+    color:rgb(238, 229, 229);
+    
+}
+.head{
+    /* background-color: rgb(240, 170, 84); */
+    font-size:100px;
+    text-align:center;
+    
+    
+}
+h1{
+    position:relative;
+    background-color:white;
+    display:inline;
+    color:rgb(18, 17, 17);
+    text-align:right;
+}
+header{
+    height:400px;
+    width:700px;
+    background-color: rgba(247, 198, 65,.1);
+    box-shadow: 0 0 10px rgba(249, 190, 64, 1);
+    position:relative;
+    top:50px;
+    left:400px;
+    text-align:center;
+    border-radius:40px;
+    font-size:20px;
+    padding:20px;
+}

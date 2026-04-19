@@ -1,0 +1,129 @@
+
+.head{
+    text-align:center;
+    font-size:50px;
+    margin:40px;
+}
+.box{
+    height:560px;
+    width:400px;
+    position:relative;
+    left:300px;
+    box-shadow: 0 0 10px rgba(220, 212, 212, 1);
+    border:10px solid rgba(255,255,255,1);
+}
+.main{
+    text-align:center;
+}
+#n{
+    font-size:20px;
+}
+#name{
+    width:380px;
+    height:30px;
+     border-radius:5px;
+}
+#email{
+    width:380px;
+    height:30px;
+    border-radius:5px;
+}
+#e{
+    font-size:20px;
+}
+#p{
+     font-size:20px;
+     position:relative;
+     right:27px;
+
+}
+#phone{
+    width:380px;
+    height:30px;
+     border-radius:5px;
+
+}
+#text{
+    width:380px;
+    height:50px;
+     border-radius:5px;
+}
+#m{
+    font-size:20px;
+    position:relative;
+     right:27px;
+}
+button{
+margin-top: 40px;
+  width: 100%;
+  padding: 22px;
+  background-color:rgba(249, 190, 64, 1) ;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.sec{
+    height:560px;
+    width:400px;
+    position:relative;
+    left:800px;
+    top:-580px;
+    box-shadow: 0 0 10px rgba(220, 212, 212, 1);
+    border:10px solid rgba(255,255,255,1);
+}
+.fa-envelope{
+   font-size:30px;
+   
+}
+.fa-phone{
+    font-size:30px;
+}
+.fa-location-dot{
+    font-size:30px;
+}
+ h3{ 
+    position:relative;
+    left:50px;
+    top:-45px;
+ }
+ .fa-instagram{
+    font-size:30px;
+    margin-left:50px;
+    
+ }
+ .fa-linkedin{
+    font-size:30px;
+    margin-left:50px;
+ }
+ .fa-facebook{
+    font-size:30px;
+    margin-left:50px;
+ }
+ .fa-whatsapp{
+    font-size:30px;
+    margin-left:50px;
+ }
+ .fa-circle-user{
+    font-size:25px;
+    position:relative;
+    left:350px;
+    bottom:30px;
+ }
+ #emai
+ {
+    font-size:25px;
+    position:relative;
+    left:350px;
+    bottom:48px;
+ }
+ #phon
+{
+     font-size:25px;
+    position:relative;
+    left:350px;
+    bottom:48px;
+ }
+
+

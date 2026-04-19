@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>She Serves</title>
+  <link rel="stylesheet" href="login.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <div class="login-box">
+    
+    <img class="image" src="newof.jpeg" alt=" "height=100px >
+    
+    
+    <h2>Login</h2>
+    <form action="home.html" method="get">
+      <label  for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+      <i class="fa-duotone fa-solid fa-circle-user"></i>
+      <label  for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+      <i class="fa-duotone fa-solid fa-phone"></i>
+      <label  for="pass">Password:</label>
+      <input type="password" id="pass" name="password"  required>
+      <i class="fa-duotone fa-regular fa-eye"></i>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</body>
+</html>

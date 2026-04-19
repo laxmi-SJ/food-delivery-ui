@@ -1,0 +1,205 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    
+} 
+
+
+h1{
+    color:hwb(216 95% 4%);
+    font-family: 'Courier New', Courier, monospace;
+    font-size:40px
+}
+ header{
+    background-color:rgba(249, 190, 64, 0.955);
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:15px 40px;
+    
+    /* border-left:10px solid rgba(0,0,0,0.5);
+     border-right:10px solid rgba(0,0,0,0.5);
+     border-top:10px solid rgba(0,0,0,0.5); */
+     height: 100px;
+
+}
+.Home{
+    position:relative;
+    right:400px;
+    font-size:30px;
+    text-decoration: none;
+    background-color: aliceblue;
+    height:30px;
+    width:250px;
+    box-shadow: 0 0 10px rgba(220, 212, 212, 1);
+    border-radius: 10%;
+    padding:10px;
+    color:rgba(249, 190, 64, 1);
+}
+.Home:hover{
+    background-color: rgba(249, 190, 64, 1);
+    width:200px;
+    color:white;
+}
+
+.Cart{
+    position:relative;
+    right:300px;
+    font-size:30px;
+    text-decoration: none;
+    background-color: aliceblue;
+    height:40px;
+    width:200px;
+    box-shadow: 0 0 10px rgba(220, 212, 212, 1);
+    border-radius: 10%;
+    padding-left:20px;
+    padding:10px;
+    padding-right:20px;
+    color:rgba(249, 190, 64, 1);
+}
+.Cart:hover{
+    background-color:rgba(249, 190, 64, 1);
+    color:white;
+}
+.About{
+    position:relative;
+    right:200px;
+    font-size:30px;
+    text-decoration: none;
+    background-color: aliceblue;
+    box-shadow: 0 0 10px rgba(220, 212, 212, 1);
+    border-radius:10%;
+    padding-left:10px;
+    padding:10px;
+    padding-right:10px;
+    color:rgba(249, 190, 64, 1);
+}
+.About:hover{
+    background-color:rgba(249, 190, 64, 1);
+    color:white;
+}
+.Contact{
+    position:relative;
+    right:100px;
+    font-size:30px;
+    /* border:2px solid rgba(0,0,0,0.8); */
+    box-shadow: 0 0 10px rgb(246, 241, 241);
+    text-decoration: none;
+    background-color: aliceblue;
+    border-radius:8%;
+    padding:10px;
+    color:rgba(249, 190, 64, 1);
+}
+.Contact:hover{
+    background-color:rgba(249, 190, 64, 1);
+    color:white;
+}
+.Orders{
+    position:relative;
+    right:30px;
+    font-size:30px;
+    text-decoration: none;
+    background-color: aliceblue;
+    box-shadow: 0 0 10px rgba(220, 212, 212, 1);
+    border-radius:10%;
+    padding:10px;
+    color:rgba(249, 190, 64, 1);
+}
+.Orders:hover{
+    background-color:rgba(249, 190, 64, 1);
+    color:white;
+}
+ .image{
+    height:500px;
+    margin:10px;
+    padding:20px;
+    width:600px;
+    /* position:absolute;
+    left:900px;
+    top:180px; */
+    border-radius:20px;
+    box-shadow: 0 0 10px rgba(220, 212, 212, 0.1);
+    background-color:transparent;
+    border-radius:40%;
+} 
+.image1{
+    position:absolute;
+    top:150px;
+    Width:500px;
+}
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+ 
+}
+
+.hea {
+  display: flex;
+  justify-content: space-between;
+  align-items: left;
+  margin-bottom: 24px;
+}
+.cart{
+    display:flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin:0px;
+    
+}
+.cart-item {
+  display: flex;
+  align-items: flex-start;
+  margin: 16px 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 12px;
+  align-items: flex-start;
+}
+
+.img1 {
+  width: 180px;
+  height: 120px;
+  border-radius: 8px;
+  margin: 16px;
+  border-radius:10%;
+  position:relative;
+  padding:1px;
+}
+.a{
+    
+    margin-top:5px;
+    margin-left:5px;
+    margin-right:5px;
+    margin-bottom:5px;
+    width:325px;
+    height:220px;
+    transition:all 0s ease-in 0s;
+    box-shadow: 0 0 10px rgba(220, 212, 212, 1);
+    padding:20px;
+    text-align:center;
+    font-size:20px;
+    border-radius:10px;
+    margin:20px;
+    
+}
+.a:hover{
+    background-color: rgba(249, 190, 64, 0.3);
+} 
+button{
+    width:100px;
+    height:40px;
+    border-radius:20px;
+    background-color:rgba(249, 190, 64, 1);
+}
+#disc{
+    font-size:15px;
+}
+#o{
+    color:rgba(249, 190, 64, 1);
+    position:relative;
+    left:50px; 
+}

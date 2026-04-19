@@ -1,0 +1,150 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.logo span {
+  color:rgba(249, 190, 64, 1);
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #000;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin: 16px 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 12px;
+}
+
+.cart-item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  margin-right: 16px;
+}
+
+.item-details {
+  flex-grow: 1;
+}
+
+.item-details h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.item-details p {
+  margin: 4px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 16px;
+}
+
+.quantity-control button {
+  background: #f1f1f1;
+  border: none;
+  padding: 4px 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.price {
+  width: 50px;
+}
+
+.remove {
+  color: rgba(249, 190, 64, 1);
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+.special-input {
+  width: 100%;
+  margin: 12px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.delivery input {
+  width: 48%;
+  padding: 10px;
+  margin: 6px 1%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.delivery .time-slot {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.summary {
+  margin-top: 20px;
+}
+
+.summary h3 {
+  margin-bottom: 8px;
+}
+
+.summary .total-row {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.summary label {
+  display: block;
+  margin: 8px 0;
+}
+
+.total {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.place-order {
+  width: 100%;
+  background-color: rgba(249, 190, 64, 1);
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-top: 16px;
+  cursor: pointer;
+}
